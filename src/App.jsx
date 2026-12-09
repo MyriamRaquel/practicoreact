@@ -1,4 +1,5 @@
+import Myfriend from "./Myfriend";
 function App() {
-  return <h1>Hello World</h1>
+  return <Myfriend texto="My Friend" />
 }
 export default App
